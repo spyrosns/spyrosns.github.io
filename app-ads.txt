@@ -1,0 +1,2 @@
+google.com, pub-4427674305357251, DIRECT, f08c47fec0942fa0
+unityads.unity3d.com, 4030898, DIRECT
